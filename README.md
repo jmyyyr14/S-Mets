@@ -124,7 +124,7 @@ Sistem ini dirancang untuk dua divisi operasional utama:
    DB_CONNECTION=mysql
    DB_HOST=127.0.0.1
    DB_PORT=3306
-   DB_DATABASE=maintenanceproject
+   DB_DATABASE=namadatabase
    DB_USERNAME=root
    DB_PASSWORD=
 
