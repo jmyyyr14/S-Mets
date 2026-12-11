@@ -44,3 +44,6 @@ Thumbs.db
 !/public/uploads/profile/
 /public/uploads/profile/*
 !/public/uploads/profile/.gitkeep
+
+# Internal PRD documents
+/prd
